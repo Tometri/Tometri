@@ -8,7 +8,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=900&color=FCEE0A&center=true&vCenter=true&multiline=true&width=700&height=44&lines=IT+Support+Specialist+%7C+Cybersecurity+Professional;MGCCC+%2726+%E2%80%94+Triple+Credential+%28A.A.S.+%2B+Diploma+%2B+Certificate%29;Pass+Christian%2C+MS+%E2%80%94+Open+to+SOC+%2F+NOC+%2F+Support+Roles)](https://git.io/typing-svg)]
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00F0FF?style=flat-square&labelColor=0A0A0A" /> <img src="https://img.shields.io/badge/AVAILABLE_FOR_HIRE-00C853?style=flat-square&labelColor=0A0A0A" /> <img src="https://img.shields.io/badge/LOCATION-Pass_Christian_MS_%2B_Remote-E8E0D0?style=flat-square&labelColor=0A0A0A" />
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00F0FF?style=flat-square&labelColor=0A0A0A" /> <img src="https://img.shields.io/badge/LOCATION-Pass_Christian_MS_%2B_Remote-E8E0D0?style=flat-square&labelColor=0A0A0A" />
 
 <a href="https://github.com/Tometri"><img src="https://img.shields.io/badge/GitHub-%40Tometri-0A0A0A?style=flat-square&logo=github&logoColor=white" /></a> <a href="https://github.com/Tometri/it_support_bot"><img src="https://img.shields.io/badge/it__support__bot-Live_Demo-0078D4?style=flat-square&logo=robotframework&logoColor=white" /></a> <a href="https://credly.com/users/tristen-mcduff"><img src="https://img.shields.io/badge/Credly-Verify-8B0000?style=flat-square&logo=credly&logoColor=white" /></a> <a href="mailto:tristenjweaver@gmail.com"><img src="https://img.shields.io/badge/Email-tristenjweaver@gmail.com-E8E0D0?style=flat-square&logo=gmail&logoColor=0A0A0A" /></a>
 
@@ -41,7 +41,7 @@
 
 Five years leading **5–12 person field operations** while earning the degree — timesheets, payroll, financial reconciliation, equipment lifecycle, field ↔ management liaison. Then pivoted that discipline into **IT Support Specialist Intern — CSCA Consulting (2023–Present)** — Windows triage, systematic diagnostics, workstation provisioning, and incident documentation that compounds.
 
-**Seeking:** SOC Analyst (Tier 1) · NOC Analyst · IT Support Specialist · Jr. Security Operations — **Pass Christian, MS, remote or Gulf Coast on-site, immediate.**
+**Seeking:** SOC Analyst (Tier 1) · NOC Analyst · IT Support Specialist · Jr. Security Operations — **Pass Christian, MS, remote or Gulf Coast on-site.**
 
 *Evidence → Repeatability → Reliability → Continuous learning.*
 
@@ -66,6 +66,12 @@ Five years leading **5–12 person field operations** while earning the degree �
 | **△** | **AWS Educate: Intro to Generative AI** | AWS | **May 20, 2026** | — |
 | **○** | **AI Literacy Professional** — *Understand / Use / Evaluate* | Pearson | **Feb 20, 2026** | — |
 | **×** | **AI in Cybersecurity** — *6-part series* | Cato Networks | **Aug 24, 2026** | — |
+| **△** | **Cato SSE Expert Certification** | Cato Networks | **Oct 31, 2026** | — |
+| **○** | **MongoDB Basics for Students** | MongoDB | **Oct 31, 2026** | — |
+| **×** | **SASE Business Impact and Strategy** | Cato Networks | **Oct 30, 2026** | — |
+| **□** | **SASE Advanced Security / Deployment and Management** | Cato Networks | **Oct 29, 2026** | — |
+| **△** | **SASE Expert Level 1 / Level 2** | Cato Networks | **Oct 29, 2026** | — |
+| **○** | **Zero Trust Security Essentials** | Cato Networks | **Oct 28, 2026** | — |
 | **□** | **CompTIA Linux+** — *voucher secured, prepping now* | CompTIA | `IN QUEUE` | — |
 
 <div align="center">
@@ -90,7 +96,7 @@ Five years leading **5–12 person field operations** while earning the degree �
 
 <br/>
 
-`Windows 10/11` `Linux (Ubuntu/Debian)` `VirtualBox` &nbsp;·&nbsp; `TCP/IP` `DNS` `DHCP` `Subnetting` `CCNA 1 & 2` `Wireless Security` &nbsp;·&nbsp; `Access Controls` `Risk Mgmt` `Threat & Vuln` `IR Fundamentals` `PenTest` `dc3dd` `ewfacquire` `Chain of Custody` `EDRM/FRCP` &nbsp;·&nbsp; `PowerShell` `Bash` `Python` `Wireshark` `Nmap` &nbsp;·&nbsp; `Azure Firewall` `TrustedLaunch` `Tailscale` `Virtual Networks`
+`Windows 10/11` `Linux (Ubuntu/Debian)` `KVM/libvirt` &nbsp;·&nbsp; `TCP/IP` `DNS` `DHCP` `Subnetting` `CCNA 1 & 2` `Wireless Security` &nbsp;·&nbsp; `Access Controls` `Risk Mgmt` `Threat & Vuln` `IR Fundamentals` `PenTest` `dc3dd` `ewfacquire` `Chain of Custody` `EDRM/FRCP` &nbsp;·&nbsp; `PowerShell` `Bash` `Python` `Wireshark` `Nmap` &nbsp;·&nbsp; `Azure Firewall` `TrustedLaunch` `Tailscale` `Virtual Networks`
 
 </div>
 
@@ -122,7 +128,7 @@ Five years leading **5–12 person field operations** while earning the degree �
 - 6 Eidolon sub-agents: coder · forensics · infra · intel · labtech · sec-ops
 - 6AM briefing cron + multi-platform bridge
 
-**Azure VNet + Firewall + SecureVM**
+**Azure VNet + Firewall + SecureVM** → [`Dossier/Documents/AzureTemplates`](https://github.com/Tometri/Dossier/tree/main/Documents/AzureTemplates)
 - VNet + Azure Firewall + SecureVM (TrustedLaunch, Secure Boot + vTPM, SSH-key auth)
 - Debian 12-gen2 · Premium LRS · Boot diagnostics
 
@@ -135,7 +141,7 @@ Five years leading **5–12 person field operations** while earning the degree �
 **Linux System Administration Labs**
 - Custom filesystem hierarchies in VMs — permissions, users/groups, multi-user ACL verification
 
-**Digital Forensics & eDiscovery**
+**Digital Forensics & eDiscovery** → [`Dossier/ObsidianVault/ComputerForensics`](https://github.com/Tometri/Dossier/tree/main/ObsidianVault/ComputerForensics)
 - dc3dd / ewfacquire / hardware write blockers · SSD challenges · EDRM / FRCP frameworks · legal hold
 
 **Penetration Testing & Network Security**
@@ -195,7 +201,6 @@ Five years leading **5–12 person field operations** while earning the degree �
 ```yaml
 seeking: ["SOC Analyst (Tier 1)", "NOC Analyst", "IT Support Specialist", "Jr. Security Operations"]
 location: "Pass Christian, MS — Remote or Gulf Coast on-site"
-availability: "Immediate — entry-level + intern-to-hire welcome"
 work_style: "Docs-first • Calm under pressure • Five years leading crews in the field"
 inbox: "tristenjweaver@gmail.com"
 ```
@@ -205,6 +210,10 @@ inbox: "tristenjweaver@gmail.com"
 *Queue needs triage? Network needs hardening? Lab needs documenting? I bring the field radio and the chain-of-custody form.*
 
 </div>
+
+### ○ Notes
+
+- **Theme note:** the KERBEROS KORP framing, unit numbers, and serial numbers are a retro theme, not an official affiliation or identifier.
 
 <div align="left">
 

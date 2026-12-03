@@ -10,7 +10,7 @@
 
 <img src="https://img.shields.io/badge/SYSTEM-ONLINE-00F0FF?style=flat-square&labelColor=0A0A0A" /> <img src="https://img.shields.io/badge/LOCATION-Pass_Christian_MS_%2B_Remote-E8E0D0?style=flat-square&labelColor=0A0A0A" />
 
-<a href="https://github.com/Tometri"><img src="https://img.shields.io/badge/GitHub-%40Tometri-0A0A0A?style=flat-square&logo=github&logoColor=white" /></a> <a href="https://github.com/Tometri/it_support_bot"><img src="https://img.shields.io/badge/it__support__bot-Live_Demo-0078D4?style=flat-square&logo=robotframework&logoColor=white" /></a> <a href="https://credly.com/users/tristen-mcduff"><img src="https://img.shields.io/badge/Credly-Verify-8B0000?style=flat-square&logo=credly&logoColor=white" /></a> <a href="mailto:tristenjweaver@gmail.com"><img src="https://img.shields.io/badge/Email-tristenjweaver@gmail.com-E8E0D0?style=flat-square&logo=gmail&logoColor=0A0A0A" /></a>
+<a href="https://github.com/Tometri"><img src="https://img.shields.io/badge/GitHub-%40Tometri-0A0A0A?style=flat-square&logo=github&logoColor=white" /></a> <a href="https://github.com/Tometri/it_support_bot"><img src="https://img.shields.io/badge/it__support__bot-Live_Demo-0078D4?style=flat-square&logo=robotframework&logoColor=white" /></a> <a href="https://credly.com/users/tristen-mcduff"><img src="https://img.shields.io/badge/Credly-Verify-8B0000?style=flat-square&logo=credly&logoColor=white" /></a> [![Kaggle](https://img.shields.io/badge/Kaggle-tristenmcduff-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/tristenmcduff) [![TryHackMe](https://img.shields.io/badge/TryHackMe-Tometri-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Tometri) <a href="mailto:tristenjweaver@gmail.com"><img src="https://img.shields.io/badge/Email-tristenjweaver@gmail.com-E8E0D0?style=flat-square&logo=gmail&logoColor=0A0A0A" /></a>
 
 </div>
 
@@ -62,12 +62,13 @@ Five years leading **5–12 person field operations** while earning the degree �
 |---|------------|--------|--------|------------|
 | **○** | **CompTIA Security+ (SY0-701)** | CompTIA | **Jun 22, 2026** | Jun 22, 2029 |
 | **×** | **ISC2 Certified in Cybersecurity (CC)** — *ACE 3cr ISCT-0011* | ISC2 | **Jul 13, 2026** | Jul 31, 2029 |
-| **□** | **Microsoft Certified: Azure Fundamentals (AZ-900)** | Microsoft | **2026** | — |
+| **□** | **Microsoft Certified: Azure Fundamentals (AZ-900)** | Microsoft | **Sep 20, 2025** | — |
 | **△** | **AWS Educate: Intro to Generative AI** | AWS | **May 20, 2026** | — |
 | **○** | **AI Literacy Professional** — *Understand / Use / Evaluate* | Pearson | **Feb 20, 2026** | — |
 | **×** | **AI in Cybersecurity** — *6-part series* | Cato Networks | **Aug 24, 2026** | — |
 | **△** | **Cato SSE Expert Certification** | Cato Networks | **Oct 31, 2026** | — |
 | **○** | **MongoDB Basics for Students** | MongoDB | **Oct 31, 2026** | — |
+| **○** | **Kaggle Python Coder** | Kaggle | **Dec 1, 2026** | — |
 | **×** | **SASE Business Impact and Strategy** | Cato Networks | **Oct 30, 2026** | — |
 | **□** | **SASE Advanced Security / Deployment and Management** | Cato Networks | **Oct 29, 2026** | — |
 | **△** | **SASE Expert Level 1 / Level 2** | Cato Networks | **Oct 29, 2026** | — |

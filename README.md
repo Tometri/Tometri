@@ -1,176 +1,236 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,30:1a1a2e,65:8B0000,100:0A0A0A&height=190&section=header&text=KERBEROS%20KORP&fontSize=52&fontColor=FCEE0A&stroke=FFFFFF&strokeWidth=0.5&desc=PANZER%20COP%20DIVISION%20%E2%80%A2%20PROTECT%20GEAR%20UNIT%20%E2%80%A2%20TYPE-2026A%20%E2%80%A2%20EST.%202001&descAlignY=62&descSize=11&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6BBF59,50:87CEEB,100:4A90D9&height=200&section=header&text=EIDOLON%27S%20REVERIE&fontSize=44&fontColor=FFFFFF&fontFamily=Press%20Start%202P&desc=TRISTEN%20McDUFF%20%E2%80%A2%20IT%20SUPPORT%20%7C%20CYBERSECURITY%20%E2%80%A2%20INDEPENDENT%20STUDIO&descAlignY=62&descSize=11&animation=fadeIn" width="100%" />
+
+<img src="assets/drift.svg" width="100%" alt="Drifting clouds over a Mondstadt meadow" />
 
 <div align="center">
 
-**`TRISTEN McDUFF`** — トリステン・マクダフ<br/>
-<sub>サイバーセキュリティ技術者 · Cyber-Security Technician</sub><br/>
-<sup>UNIT <code>TM-2026A</code> &nbsp;|&nbsp; S/N <code>MGCCC-CYBER-202605</code> &nbsp;|&nbsp; REV <code>2.077</code> &nbsp;|&nbsp; EST. 2001</sup>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=13&duration=2800&pause=1000&color=2E7D32&center=true&vCenter=true&multiline=true&width=760&height=88&lines=IT+Support+Specialist;Cybersecurity+Professional;Founder+%E2%80%94+Eidolon%27s+Reverie;Melody+King+%E2%80%94+Demo+Live+on+Itch.io)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=900&color=FCEE0A&center=true&vCenter=true&multiline=true&width=700&height=44&lines=IT+Support+Specialist+%7C+Cybersecurity+Professional;MGCCC+%2726+%E2%80%94+Triple+Credential+%28A.A.S.+%2B+Diploma+%2B+Certificate%29;Pass+Christian%2C+MS+%E2%80%94+Open+to+SOC+%2F+NOC+%2F+Support+Roles)](https://git.io/typing-svg)]
+Tristen McDuff — IT Support Specialist & Cybersecurity Professional. Seeking SOC / NOC / IT Support — remote or Gulf Coast.
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00F0FF?style=flat-square&labelColor=0A0A0A" /> <img src="https://img.shields.io/badge/LOCATION-Pass_Christian_MS_%2B_Remote-E8E0D0?style=flat-square&labelColor=0A0A0A" />
+<a href="https://github.com/Tometri"><img src="https://img.shields.io/badge/GitHub-%40Tometri-2E7D32?style=flat-square&logo=github&logoColor=white&labelColor=1B5E20" /></a> <a href="https://www.linkedin.com/in/tristen-mcduff"><img src="https://img.shields.io/badge/LinkedIn-Tristen_McDuff-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a> <a href="https://www.instagram.com/eidolonsreverie"><img src="https://img.shields.io/badge/Instagram-eidolonsreverie-E1306C?style=flat-square&logo=instagram&logoColor=white" /></a> <a href="https://credly.com/users/tristen-mcduff"><img src="https://img.shields.io/badge/Credly-Verify-4A90D9?style=flat-square&logo=credly&logoColor=white" /></a> <a href="mailto:tristenjweaver@gmail.com"><img src="https://img.shields.io/badge/Email-tristenjweaver@gmail.com-D9A441?style=flat-square&logo=gmail&logoColor=1B5E20&labelColor=2E7D32" /></a>
 
-<a href="https://github.com/Tometri"><img src="https://img.shields.io/badge/GitHub-%40Tometri-0A0A0A?style=flat-square&logo=github&logoColor=white" /></a> <a href="https://github.com/Tometri/it_support_bot"><img src="https://img.shields.io/badge/it__support__bot-Live_Demo-0078D4?style=flat-square&logo=robotframework&logoColor=white" /></a> <a href="https://credly.com/users/tristen-mcduff"><img src="https://img.shields.io/badge/Credly-Verify-8B0000?style=flat-square&logo=credly&logoColor=white" /></a> [![Kaggle](https://img.shields.io/badge/Kaggle-tristenmcduff-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/tristenmcduff) [![TryHackMe](https://img.shields.io/badge/TryHackMe-Tometri-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Tometri) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Tometri-FFD21F?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/Tometri) [![Codewars](https://img.shields.io/badge/Codewars-Tometri-B1361E?style=flat-square&logo=codewars&logoColor=white)](https://codewars.com/users/Tometri) [![LeetCode](https://img.shields.io/badge/LeetCode-Tometri-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Tometri) [![Codédex](https://img.shields.io/badge/Codédex-Tometri-0A0A0A?style=flat-square&logo=codedex&logoColor=white)](https://www.codedex.io/@Tometri) [![Boot.dev](https://img.shields.io/badge/Boot.dev-Tometri-F7B500?style=flat-square&logo=boot.dev&logoColor=black)](https://www.boot.dev/u/Tometri) <a href="mailto:tristenjweaver@gmail.com"><img src="https://img.shields.io/badge/Email-tristenjweaver@gmail.com-E8E0D0?style=flat-square&logo=gmail&logoColor=0A0A0A" /></a>
+<sub><a href="#now">01 · Right Now</a> — <a href="#character">02 · Character</a> — <a href="#releases">03 · Releases</a> — <a href="#quests">04 · Quest Log</a> — <a href="#equipment">05 · Equipment</a> — <a href="#inventory">06 · Inventory</a> — <a href="#experience">07 · Adventure Log</a> — <a href="#training">08 · Training</a> — <a href="#stats">09 · Stats</a> — <a href="#save">10 · Save File</a></sub>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a name="now"></a>
+<sub>01 · いま</sub>
+
+# Right Now
+
+Melody King — my first release from Eidolon's Reverie — has a playable demo live on itch.io now. I'm prepping CompTIA Linux+ daily (voucher secured, exam target Mar 12–14, 2027) and starting at the University of Southern Mississippi in Spring 2027. The Kerberos home lab runs five VMs, and the latest earns are Kaggle Python Coder and Kaggle Intro to Programming (Dec 2026).
+
+```
+┌─ NOW PLAYING ───────────────────────────────┐
+│  ♪ MELODY KING — DEMO LIVE ON ITCH.IO       │
+│  ☀ SKY CLEAR · WIND LIGHT · DANDELIONS UP   │
+└─────────────────────────────────────────────┘
+```
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a name="character"></a>
+<sub>02 · 身元</sub>
+
+# Character
+
+IT Support Specialist and Cybersecurity Professional based in Pass Christian, MS. A.A.S. Cybersecurity Technology from Mississippi Gulf Coast Community College (May 2026) — a triple credential in a single term (A.A.S. + Diploma + Career Certificate) — earned while leading 5–12 person field crews as Operations Lead at Gulf Coast Landscape Management.
+
+I also run Eidolon's Reverie, my independent studio for my own releases — games and software. I work docs-first: evidence → repeatability → reliability. Full archive, labs, and study notes live in the [Dossier](https://github.com/Tometri/Dossier).
+
+```
+┌─ CHARACTER CARD ────────────────────────────┐
+│  NAME:    TRISTEN McDUFF                    │
+│  CLASS:   IT SUPPORT · CYBERSECURITY        │
+│  BASE:    PASS CHRISTIAN, MS                │
+│  SEEKING: SOC / NOC / IT SUPPORT            │
+│  STUDIO:  EIDOLON'S REVERIE                 │
+└─────────────────────────────────────────────┘
+```
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a name="releases"></a>
+<sub>03 · 作品</sub>
+
+# Releases
+
+Eidolon's Reverie is my independent studio for my own releases — games and software alike. The LLC is in progress, not yet registered. First release below; more to come. Follow along on [Instagram](https://www.instagram.com/eidolonsreverie) (brand new — release news lives there first).
+
+```
+┌─ MELODY KING ──────────────────────────────────┐
+│  GENRE:  NARRATIVE TURN-BASED RPG              │
+│  ENGINE: GODOT 4.7 · EIDOLON'S REVERIE         │
+│  PLAY:   5–7 HRS STORY · 25–35 HRS 100%        │
+└────────────────────────────────────────────────┘
+```
+
+**Melody King** — *a narrative turn-based RPG about music, nightmares, and the people who drag you back from both.*
+
+Follow Nate and his band through a nightmare-soaked run at making it as musicians. Made in collaboration with Nathan Howard ("The Melody King"). Built in Godot 4.7 on Eidolon's Reverie, a reusable data-driven in-house engine — dialogue, combat, quests, equipment, save/load, shops, skill trees, world travel — designed to also produce visual novels, dungeon crawlers, life-sims, sandbox games, and tactics/strategy RPGs by swapping data.
+
+The demo, playable now: 8 story chapters · 10 explorable areas · 49 enemy types · 14 party members · 228 items & equipment · 14 side-quests · 44 achievements · New Game+ / NG++ with per-character POV · infinite-scaling endgame. Main story 5–7 hrs · 100% completion 25–35 hrs.
+
+**[Play the demo — itch.io](https://tometri.itch.io/melodyking)** · **[Watch — YouTube](https://youtu.be/p-urOLMPGJ4)** · **[Eidolon's Reverie on Instagram](https://www.instagram.com/eidolonsreverie)**
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a name="quests"></a>
+<sub>04 · 認証</sub>
+
+# Quest Log
+
+**QUEST LOG — 16/17 COMPLETE** · ▸ Active quest: CompTIA Linux+ (XK0-006) — exam target Mar 12–14, 2027
+
+| Credential | Issuer | Earned | Valid Thru |
+|------------|--------|--------|------------|
+| **CompTIA Security+ (SY0-701)** | CompTIA | **Jun 22, 2026** | Jun 22, 2029 |
+| **ISC2 Certified in Cybersecurity (CC)** | ISC2 | **Jul 13, 2026** | Jul 31, 2029 |
+| **Microsoft Certified: Azure Fundamentals (AZ-900)** | Microsoft | **Sep 20, 2025** | — |
+| **AWS Educate: Intro to Generative AI** | AWS | **May 20, 2026** | — |
+| **AI Literacy Professional** | Pearson | **Feb 20, 2026** | — |
+| **AI in Cybersecurity** | Cato Networks | **Aug 24, 2026** | — |
+| **Cato SSE Expert Certification** | Cato Networks | **Oct 31, 2026** | — |
+| **MongoDB Basics for Students** | MongoDB | **Oct 31, 2026** | — |
+| **SASE Business Impact and Strategy** | Cato Networks | **Oct 30, 2026** | — |
+| **SASE Advanced Security** | Cato Networks | **Oct 29, 2026** | — |
+| **SASE Deployment and Management** | Cato Networks | **Oct 29, 2026** | — |
+| **SASE Expert Level 1** | Cato Networks | **Oct 29, 2026** | — |
+| **SASE Expert Level 2** | Cato Networks | **Oct 29, 2026** | — |
+| **Zero Trust Security Essentials** | Cato Networks | **Oct 28, 2026** | — |
+| **Kaggle Python Coder** | Kaggle | **Dec 1, 2026** | — |
+| **Kaggle Intro to Programming** | Kaggle | **Dec 4, 2026** | — |
+| **CompTIA Linux+ (XK0-006)** — *voucher secured, prepping now* | CompTIA | `IN QUEUE` | — |
+
+<sub>Verify on <a href="https://credly.com/users/tristen-mcduff"><b>credly.com/users/tristen-mcduff</b></a> · Kaggle credentials live on <a href="https://www.kaggle.com/tristenmcduff">Kaggle</a></sub>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a name="equipment"></a>
+<sub>05 · 装備</sub>
+
+# Equipment
+
+The tools I reach for daily — systems, scripting, cloud, and the lab that runs them.
+
+<sub>OPERATING SYSTEMS</sub>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=windows" width="48" /><br /><sub>Windows</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=linux" width="48" /><br /><sub>Linux</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=ubuntu" width="48" /><br /><sub>Ubuntu</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=debian" width="48" /><br /><sub>Debian</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=kali" width="48" /><br /><sub>Kali</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=apple" width="48" /><br /><sub>macOS</sub></td>
+  </tr>
+</table>
+
+<sub>SCRIPTING &amp; TOOLS</sub>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=powershell" width="48" /><br /><sub>PowerShell</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=bash" width="48" /><br /><sub>Bash</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=python" width="48" /><br /><sub>Python</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git" width="48" /><br /><sub>Git</sub></td>
+    <td align="center"><img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&amp;logo=godotengine&amp;logoColor=white&amp;labelColor=2E7D32" /><br /><sub>Godot 4.7</sub></td>
+    <td align="center"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&amp;logo=wireshark&amp;logoColor=white&amp;labelColor=2E7D32" /><br /><sub>Wireshark</sub></td>
+    <td align="center"><img src="https://img.shields.io/badge/Nmap-2E7D32?style=flat-square&amp;logo=nmap&amp;logoColor=white&amp;labelColor=1B5E20" /><br /><sub>Nmap</sub></td>
+  </tr>
+</table>
+
+<sub>CLOUD &amp; VIRTUALIZATION</sub>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=azure" width="48" /><br /><sub>Azure</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=aws" width="48" /><br /><sub>AWS</sub></td>
+    <td align="center"><img src="https://img.shields.io/badge/KVM%2Flibvirt-2E7D32?style=flat-square&amp;logo=linux&amp;logoColor=FFFFFF&amp;labelColor=1B5E20" /><br /><sub>KVM / libvirt</sub></td>
+    <td align="center"><img src="https://img.shields.io/badge/Tailscale-00BFFF?style=flat-square&amp;logo=tailscale&amp;logoColor=white&amp;labelColor=2E7D32" /><br /><sub>Tailscale</sub></td>
+  </tr>
+</table>
+
+`TCP/IP` `DNS` `DHCP` `Subnetting` `CCNA 1 & 2` `Wireless Security` · `Access Controls` `Risk Mgmt` `Threat & Vuln` `IR Fundamentals` `PenTest` `dc3dd` `ewfacquire` `Chain of Custody` `EDRM/FRCP` · `Godot 4.7` `Azure Firewall` `TrustedLaunch` `Virtual Networks`
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a name="inventory"></a>
+<sub>06 · 研究</sub>
+
+# Inventory
+
+Things I've built, and the lab they run on.
+
+<div align="left">
+
+**it_support_bot** — Python IT support chatbot: scored retrieval over a curated knowledge base with cited sources, and a deterministic fallback when no LLM key is present. `http.server` UI + CLI, escalation paths, scoped to password resets, VPN, and error codes.
+
+[![it_support_bot](https://github-readme-stats.vercel.app/api/pin/?username=Tometri&repo=it_support_bot&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&icon_color=4A90D9&text_color=334155)](https://github.com/Tometri/it_support_bot)
+
+</div>
+
+<div align="right">
+
+**Dossier** — Full archive, labs, and study notes: every cert, lab, and project documented as portfolio evidence.
+
+[![Dossier](https://github-readme-stats.vercel.app/api/pin/?username=Tometri&repo=Dossier&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&icon_color=4A90D9&text_color=334155)](https://github.com/Tometri/Dossier)
 
 </div>
 
 <div align="left">
 
-```ansi
-[38;5;240m┌─ [38;5;15mkerberos@tm-2026a[38;5;240m:[38;5;51m/dossier[38;5;240m ────────────────────────────────  --:-- 15.734kHz ─┐[0m
-[38;5;240m│ [38;5;196m● [38;5;11m● [38;5;46m●[38;5;240m   KERBEROS KORP — PROTECT GEAR TERMINAL  •  REV 2.077  •  EST. 2001         │[0m
-[38;5;240m└──────────────────────────────────────────────────────────────────────────────┘[0m
-[38;5;15m  ◇  ◯  ×  □  △          S Y S T E M   C H E C K   . . .   O K                  [0m
-[38;5;252m  UNIT TM-2026A  •  KERBEROS KORP  •  MGCCC CYBER v2026.05  •  TRIPLE            [0m
-[38;5;245m  CRT 15.734kHz / 60Hz  •  MEM 15/15 BLOCKS  •  SAVED                            [0m
-```
+**omarchy-999-sunset-theme** — Omarchy theme in a dark Juice WRLD / City Morgue core.
+
+[![omarchy-999-sunset-theme](https://github-readme-stats.vercel.app/api/pin/?username=Tometri&repo=omarchy-999-sunset-theme&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&icon_color=4A90D9&text_color=334155)](https://github.com/Tometri/omarchy-999-sunset-theme)
 
 </div>
 
----
+<div align="right">
 
-### ◯ Identity — `00_identity.md`
+**omarchy-sunset-drive-theme** — Omarchy theme in city-pop / synthwave.
 
-<table>
-<tr>
-<td width="62%" valign="top">
-
-**TRISTEN McDUFF — Cyber-Security Technician · IT Support Specialist**
-
-**A.A.S. Cybersecurity Technology — Mississippi Gulf Coast Community College — May 2026** — *School of Engineering, Math, Data Science & IT, Harrison County Campus.* **Triple credential in one term:** A.A.S. + Diploma + Career Certificate.
-
-Five years leading **5–12 person field operations** while earning the degree — timesheets, payroll, financial reconciliation, equipment lifecycle, field ↔ management liaison. Then pivoted that discipline into **IT Support Specialist Intern — CSCA Consulting (2023–Present)** — Windows triage, systematic diagnostics, workstation provisioning, and incident documentation that compounds.
-
-**Seeking:** SOC Analyst (Tier 1) · NOC Analyst · IT Support Specialist · Jr. Security Operations — **Pass Christian, MS, remote or Gulf Coast on-site.**
-
-*Evidence → Repeatability → Reliability → Continuous learning.*
-
-</td>
-<td width="38%" valign="top" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Tometri&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0A0A&title_color=FCEE0A&icon_color=00F0FF&text_color=E8E0D0&border_radius=8" width="100%" />
-
-<sub>GULF COAST, MS · QA: MGCCC · EST. 2001</sub>
-
-</td>
-</tr>
-</table>
-
-### × Certifications — `01_certs.rom`
-
-| | Credential | Issuer | Earned | Valid Thru |
-|---|------------|--------|--------|------------|
-| **○** | **CompTIA Security+ (SY0-701)** | CompTIA | **Jun 22, 2026** | Jun 22, 2029 |
-| **×** | **ISC2 Certified in Cybersecurity (CC)** — *ACE 3cr ISCT-0011* | ISC2 | **Jul 13, 2026** | Jul 31, 2029 |
-| **□** | **Microsoft Certified: Azure Fundamentals (AZ-900)** | Microsoft | **Sep 20, 2025** | — |
-| **△** | **AWS Educate: Intro to Generative AI** | AWS | **May 20, 2026** | — |
-| **○** | **AI Literacy Professional** — *Understand / Use / Evaluate* | Pearson | **Feb 20, 2026** | — |
-| **×** | **AI in Cybersecurity** — *6-part series* | Cato Networks | **Aug 24, 2026** | — |
-| **△** | **Cato SSE Expert Certification** | Cato Networks | **Oct 31, 2026** | — |
-| **○** | **MongoDB Basics for Students** | MongoDB | **Oct 31, 2026** | — |
-| **○** | **Kaggle Python Coder** | Kaggle | **Dec 1, 2026** | — |
-| **×** | **SASE Business Impact and Strategy** | Cato Networks | **Oct 30, 2026** | — |
-| **□** | **SASE Advanced Security / Deployment and Management** | Cato Networks | **Oct 29, 2026** | — |
-| **△** | **SASE Expert Level 1 / Level 2** | Cato Networks | **Oct 29, 2026** | — |
-| **○** | **Zero Trust Security Essentials** | Cato Networks | **Oct 28, 2026** | — |
-| **□** | **CompTIA Linux+** — *voucher secured, prepping now* | CompTIA | `IN QUEUE` | — |
-
-<div align="center">
-
-<sub><a href="https://credly.com/users/tristen-mcduff">credly.com/users/tristen-mcduff</a> · <code>60-PIN · GOLD CONTACTS · BATTERY BACKED</code></sub>
-
-```
-┌─────────────────────────────────────────────────┐
-│  CART  •  60-PIN  •  CHR / PRG  •  CIC LOCK     │
-│  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ │
-│  PCB REV: TM-2026A  •  REGION: NTSC-U  •  SAVE: BATTERY BACKED │
-└─────────────────────────────────────────────────┘
-```
+[![omarchy-sunset-drive-theme](https://github-readme-stats.vercel.app/api/pin/?username=Tometri&repo=omarchy-sunset-drive-theme&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&icon_color=4A90D9&text_color=334155)](https://github.com/Tometri/omarchy-sunset-drive-theme)
 
 </div>
 
-### □ Skills — `02_arsenal.list`
+**Home lab — Kerberos host** — Debian + libvirt/KVM, five VMs: srv1 Ubuntu Server · desk1 Ubuntu Desktop · rocky1 Rocky Linux · arch1 Arch (daily driver) · kali1 Kali. Hermes Agent self-hosted AI infrastructure on top.
 
-<div align="center">
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,debian,kali,apple" /> <img src="https://skillicons.dev/icons?i=powershell,bash,python,git" /> <img src="https://skillicons.dev/icons?i=azure,aws" />
+<a name="experience"></a>
+<sub>07 · 実務</sub>
 
-<br/>
+# Adventure Log
 
-`Windows 10/11` `Linux (Ubuntu/Debian)` `KVM/libvirt` &nbsp;·&nbsp; `TCP/IP` `DNS` `DHCP` `Subnetting` `CCNA 1 & 2` `Wireless Security` &nbsp;·&nbsp; `Access Controls` `Risk Mgmt` `Threat & Vuln` `IR Fundamentals` `PenTest` `dc3dd` `ewfacquire` `Chain of Custody` `EDRM/FRCP` &nbsp;·&nbsp; `PowerShell` `Bash` `Python` `Wireshark` `Nmap` &nbsp;·&nbsp; `Azure Firewall` `TrustedLaunch` `Tailscale` `Virtual Networks`
-
-</div>
-
-### △ Experience — `03_deployments.log`
+Two roles, one through-line: keep systems running, and prove it with documentation.
 
 **IT Support Specialist Intern — CSCA Consulting | 2023 – Present**
 - Windows hardware/software support — diagnose, resolve, document with minimal downtime
-- Systematic OS / app / peripheral triage → repeatable fixes in the KB
-- Workstation provisioning & operational sys tasks — fleet stays consistent
-- Incident and resolution logs that compound — the next ticket is faster
-- Queue triage with teammates — nothing flatlines
+- Systematic OS / app / peripheral triage → repeatable fixes in the knowledge base
+- Workstation provisioning and operational system tasks — fleet stays consistent
 
 **Operations Lead & Administrative Systems Coordinator — Gulf Coast Landscape Management | Aug 2019 – Present | Bay St. Louis, MS**
-- Led 5–12 person crews across concurrent job sites while completing A.A.S.
-- Owned timesheets / payroll / operational reporting — auditable, on time
-- Built financial system: receipt reconciliation + categorized expense tracking
-- Maintained employee / tax / insurance / project docs; tracked preventive maintenance
-- Field ↔ management liaison — logistics, de-conflict, deliver
+- Led 5–12 person field crews across concurrent job sites while completing the A.A.S.
+- Owned timesheets, payroll, and operational reporting — auditable, on time
+- Built the financial system: receipt reconciliation + categorized expense tracking; field ↔ management liaison
 
-### ○ Projects & Labs — `04_research/`
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a name="training"></a>
+<sub>08 · 学歴</sub>
 
-**Self-Hosted AI Agent Infrastructure**
-<br/><sub>Hermes Agent × Tailscale × Discord × Photon iMessage</sub>
-- Always-on host: sleep/hibernate off on AC, lid → `do nothing`
-- 6 Eidolon sub-agents: coder · forensics · infra · intel · labtech · sec-ops
-- 6AM briefing cron + multi-platform bridge
+# Training
 
-**Azure VNet + Firewall + SecureVM** → [`Dossier/Documents/AzureTemplates`](https://github.com/Tometri/Dossier/tree/main/Documents/AzureTemplates)
-- VNet + Azure Firewall + SecureVM (TrustedLaunch, Secure Boot + vTPM, SSH-key auth)
-- Debian 12-gen2 · Premium LRS · Boot diagnostics
+Associate of Applied Science — Cybersecurity Technology, Mississippi Gulf Coast Community College (May 2026), with Diploma + Career Certificate also awarded Spring 2026 — a triple credential in a single term. Admitted to the University of Southern Mississippi, Online campus, for Spring 2027; Online Orientation completed Dec 4, 2026.
 
-**Secure Ubuntu Server Design**
-- Physical → Network → OS hardening — UFW · SSH keys · Fail2Ban · auditd · AppArmor
+> Currently listed as Information Technology: the application portal would not allow Cybersecurity to be selected, so a program change to the Cybersecurity BAS has been requested. The BAS is not confirmed — this is the honest status, and it will be updated when the change is approved.
 
-</td>
-<td width="50%" valign="top">
-
-**Linux System Administration Labs**
-- Custom filesystem hierarchies in VMs — permissions, users/groups, multi-user ACL verification
-
-**Digital Forensics & eDiscovery** → [`Dossier/ObsidianVault/ComputerForensics`](https://github.com/Tometri/Dossier/tree/main/ObsidianVault/ComputerForensics)
-- dc3dd / ewfacquire / hardware write blockers · SSD challenges · EDRM / FRCP frameworks · legal hold
-
-**Penetration Testing & Network Security**
-- Hands-on PenTest implementation lab + CCNA 1&2 + wireless security + Windows/Linux server administration
-
-**IT Support Chatbot (Python)** → [`Tometri/it_support_bot`](https://github.com/Tometri/it_support_bot)
-- Scored chunk retrieval over curated KB + cited sources · deterministic fallback without LLM key
-- `http.server` UI + CLI · escalation paths · scoped: password resets, VPN, error codes
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-[![it_support_bot](https://github-readme-stats.vercel.app/api/pin/?username=Tometri&repo=it_support_bot&theme=tokyonight&hide_border=true&bg_color=0A0A0A&title_color=FCEE0A&icon_color=00F0FF&text_color=E8E0D0)](https://github.com/Tometri/it_support_bot) [![Dossier](https://github-readme-stats.vercel.app/api/pin/?username=Tometri&repo=Dossier&theme=tokyonight&hide_border=true&bg_color=0A0A0A&title_color=E8E0D0&icon_color=00F0FF&text_color=E8E0D0)](https://github.com/Tometri/Dossier)
-
-</div>
-
-### × Education — `05_academic.record`
-
-<div align="center">
-
-**MISSISSIPPI GULF COAST COMMUNITY COLLEGE** — *School of Engineering, Math, Data Science & IT — Harrison County Campus*
-
-**Associate of Applied Science — Cybersecurity Technology — May 2026** — *Diploma + Career Certificate also awarded Spring 2026 — triple credential*
-
-</div>
+<details>
+<summary><b>▸ MGCCC coursework</b></summary>
 
 | Course | Cr | Course | Cr |
 |--------|----|--------|----|
@@ -183,49 +243,66 @@ Five years leading **5–12 person field operations** while earning the degree �
 | IST 1613: Computer Forensics | 3 | ADM 1001: Python Programming (Tulane) | 3 |
 |  |  | ENG 1123 / ENG 2133 / SPT 1113 | 9 |
 
-<div align="center">
 <sub>ISC2 CC awarded 3 semester hours via ACE (ISCT-0011).</sub>
-</div>
 
-### □ Activity — `06_syscheck`
+</details>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a name="stats"></a>
+<sub>09 · 稼働状況</sub>
+
+# Stats
+
+Public activity, live from GitHub.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tometri&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A0A0A&title_color=FCEE0A&text_color=E8E0D0&hide=html" height="155" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tometri&theme=tokyonight&hide_border=true&background=0A0A0A&ring=FCEE0A&fire=FF0055&currStreakLabel=00F0FF&currStreakNum=E8E0D0&sideNums=E8E0D0&sideLabels=E8E0D0&dates=C0C5CE" height="155" />
+<img src="https://github-readme-stats.vercel.app/api?username=Tometri&show_icons=true&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&icon_color=4A90D9&text_color=334155&border_radius=8" width="100%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tometri&layout=compact&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&text_color=334155&hide=html" height="155" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tometri&hide_border=true&background=F7FBFF&ring=2E7D32&fire=F2C94C&currStreakLabel=4A90D9&currStreakNum=334155&sideNums=334155&sideLabels=334155&dates=64748B" height="155" />
+
+<img src="https://komarev.com/ghpvc/?username=Tometri&label=PROFILE+VIEWS&color=2E7D32&style=flat-square" />
 
 </div>
 
-### △ Contact — `07_comms.yaml`
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a name="save"></a>
+<sub>10 · 通信</sub>
+
+# Save File
+
+Open a channel — the fastest way to reach me is email.
 
 <div align="center">
 
 ```yaml
+# — SAVE FILE 01 — TRISTEN McDUFF —
 seeking: ["SOC Analyst (Tier 1)", "NOC Analyst", "IT Support Specialist", "Jr. Security Operations"]
 location: "Pass Christian, MS — Remote or Gulf Coast on-site"
 work_style: "Docs-first • Calm under pressure • Five years leading crews in the field"
+studio: "Eidolon's Reverie — independent studio, LLC in progress"
 inbox: "tristenjweaver@gmail.com"
 ```
 
-<a href="mailto:tristenjweaver@gmail.com"><img src="https://img.shields.io/badge/Contact-tristenjweaver@gmail.com-FCEE0A?style=flat-square&labelColor=0A0A0A&logo=gmail&logoColor=0A0A0A" /></a> <a href="https://credly.com/users/tristen-mcduff"><img src="https://img.shields.io/badge/Credly-Verify-0A0A0A?style=flat-square&logo=credly&logoColor=white" /></a> <a href="https://github.com/Tometri"><img src="https://img.shields.io/badge/GitHub-@Tometri-0A0A0A?style=flat-square&logo=github&logoColor=white" /></a>
+<sub>Elsewhere: <a href="https://tryhackme.com/p/Tometri">TryHackMe</a> · <a href="https://huggingface.co/Tometri">Hugging Face</a> · <a href="https://codewars.com/users/Tometri">Codewars</a> · <a href="https://leetcode.com/u/Tometri">LeetCode</a> · <a href="https://www.codedex.io/@Tometri">Codédex</a> · <a href="https://www.boot.dev/u/Tometri">Boot.dev</a> · <a href="https://github.com/Tometri/Dossier">Dossier</a></sub>
 
 *Queue needs triage? Network needs hardening? Lab needs documenting? I bring the field radio and the chain-of-custody form.*
 
 </div>
 
-### ○ Notes
+<img src="assets/divider.svg" width="100%" alt="" />
 
-- **Theme note:** the KERBEROS KORP framing, unit numbers, and serial numbers are a retro theme, not an official affiliation or identifier.
+- **Studio note:** Eidolon's Reverie is an independent studio for my own releases; the LLC is in progress, not yet registered.
 
-<div align="left">
-
-```ansi
-[38;5;240m┌─────────────────────────────────────────────────────────────────────────┐[0m
-[38;5;240m│  [38;5;15mKERBEROS KORP  •  PANZER COP DIVISION  •  PROTECT GEAR UNIT  •  ©2001-2026[38;5;240m  │[0m
-[38;5;240m│  [38;5;252m“Good technicians document. Great ones make the next tech’s job easier.”[38;5;240m       │[0m
-[38;5;240m└─────────────────────────────────────────────────────────────────────────┘[0m
-[38;5;250mkerberos@tm-2026a[38;5;240m:[38;5;51m/dossier[38;5;250m$[38;5;15m █[0m
+```
+┌─────────────────────────────────────────────┐
+│  “Every release starts as a reverie.”       │
+│   — EIDOLON'S REVERIE · INDEPENDENT STUDIO  │
+└─────────────────────────────────────────────┘
 ```
 
-</div>
+> ✓ GAME SAVED — SLOT 01
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:0A0A0A&height=90&section=footer&text=END%20OF%20LINE%20%E2%80%94%20%E6%9C%80%E7%B5%82%E8%A1%8C&fontSize=11&fontColor=4a5568&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6BBF59,50:87CEEB,100:4A90D9&height=90&section=footer&text=TO%20BE%20CONTINUED...&fontSize=16&fontColor=FFFFFF&fontFamily=Press%20Start%202P&desc=EIDOLON%27S%20REVERIE%20%E2%80%94%20EVERY%20RELEASE%20STARTS%20AS%20A%20REVERIE&descSize=11&animation=fadeIn" width="100%" />

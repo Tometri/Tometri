@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="28" viewBox="0 0 1000 28" role="img" aria-label="Section divider">
+  <g stroke="#2E7D32" stroke-width="1.5" opacity="0.55" fill="none">
+    <line x1="44" y1="14" x2="956" y2="14"/>
+    <polyline points="44,6 36,6 36,22 44,22"/>
+    <polyline points="956,6 964,6 964,22 956,22"/>
+  </g>
+  <g fill="#F2C94C">
+    <rect x="496" y="10" width="8" height="8" transform="rotate(45 500 14)"/>
+  </g>
+  <g fill="#2E7D32">
+    <rect x="472" y="12" width="4" height="4"/>
+    <rect x="524" y="12" width="4" height="4"/>
+  </g>
+</svg>

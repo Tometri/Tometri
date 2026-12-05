@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6BBF59,50:87CEEB,100:4A90D9&height=190&section=header&text=EIDOLON%27S%20REVERIE&fontSize=52&fontColor=FFFFFF&desc=TRISTEN%20McDUFF%20%E2%80%A2%20IT%20SUPPORT%20%7C%20CYBERSECURITY%20%E2%80%A2%20INDEPENDENT%20STUDIO&descAlignY=62&descSize=11&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6BBF59,50:87CEEB,100:4A90D9&height=200&section=header&text=EIDOLON%27S%20REVERIE&fontSize=44&fontColor=FFFFFF&fontFamily=Press%20Start%202P&desc=TRISTEN%20McDUFF%20%E2%80%A2%20IT%20SUPPORT%20%7C%20CYBERSECURITY%20%E2%80%A2%20INDEPENDENT%20STUDIO&descAlignY=62&descSize=11&animation=fadeIn" width="100%" />
 
 <div align="center">
 
@@ -6,24 +6,27 @@
 <sub>サイバーセキュリティ技術者 · Cyber-Security Technician</sub><br/>
 <sup>Founder, <b>Eidolon's Reverie</b> — independent studio · LLC in progress</sup>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2400&pause=900&color=2E7D32&center=true&vCenter=true&multiline=true&width=700&height=44&lines=IT+Support+Specialist+%7C+Cybersecurity+Professional;Founder+%E2%80%94+Eidolon%27s+Reverie+%C2%B7+Melody+King+demo+live;MGCCC+%2726+%E2%80%94+Triple+Credential+%28A.A.S.+%2B+Diploma+%2B+Certificate%29)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=13&duration=2800&pause=1000&color=2E7D32&center=true&vCenter=true&multiline=true&width=760&height=88&lines=IT+Support+Specialist;Cybersecurity+Professional;Founder+%E2%80%94+Eidolon%27s+Reverie;Melody+King+%E2%80%94+Demo+Live+on+Itch.io)](https://git.io/typing-svg)
 
 <img src="https://img.shields.io/badge/STUDIO-Eidolon%27s_Reverie-2E7D32?style=flat-square&labelColor=1B5E20" /> <img src="https://img.shields.io/badge/LOCATION-Pass_Christian_MS_%2B_Remote-4A90D9?style=flat-square&labelColor=2E7D32" /> <img src="https://img.shields.io/badge/SEEKING-SOC_%2F_NOC_%2F_SUPPORT-D9A441?style=flat-square&labelColor=2E7D32" />
 
 <a href="https://github.com/Tometri"><img src="https://img.shields.io/badge/GitHub-%40Tometri-2E7D32?style=flat-square&logo=github&logoColor=white&labelColor=1B5E20" /></a> <a href="https://www.linkedin.com/in/tristen-mcduff"><img src="https://img.shields.io/badge/LinkedIn-Tristen_McDuff-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a> <a href="https://www.instagram.com/eidolonsreverie"><img src="https://img.shields.io/badge/Instagram-eidolonsreverie-E1306C?style=flat-square&logo=instagram&logoColor=white" /></a> <a href="https://credly.com/users/tristen-mcduff"><img src="https://img.shields.io/badge/Credly-Verify-4A90D9?style=flat-square&logo=credly&logoColor=white" /></a> <a href="mailto:tristenjweaver@gmail.com"><img src="https://img.shields.io/badge/Email-tristenjweaver@gmail.com-D9A441?style=flat-square&logo=gmail&logoColor=1B5E20&labelColor=2E7D32" /></a>
 
+<br/>
+<b>▶ PRESS START ◀</b><br/>
+<sub>scroll to begin</sub>
+
 </div>
 
----
+<div align="center">✦ ─ ─ ─ ─ ─ ─ ─ ✦</div>
 
-### ◯ `00 — RIGHT NOW` // いま
+### ▶ `00 — RIGHT NOW` // いま
 
-```ansi
-┌─ reverie@mondstadt:~/meadow ───────────────────────┐
-│  ☀  SKY CLEAR  •  WIND LIGHT  •  DANDELIONS UP      │
-│  EIDOLON'S REVERIE — FIELD LOG                       │
-└─────────────────────────────────────────────────────┘
-reverie@mondstadt:~/meadow$ ./now --status
+```
+┌─ NOW PLAYING ───────────────────────────────┐
+│  ♪ MELODY KING — DEMO LIVE ON ITCH.IO       │
+│  ☀ SKY CLEAR · WIND LIGHT · DANDELIONS UP   │
+└─────────────────────────────────────────────┘
 ```
 
 **Right now:**
@@ -33,19 +36,27 @@ reverie@mondstadt:~/meadow$ ./now --status
 - **Home lab (Kerberos)** — Debian + libvirt/KVM, five VMs running; self-hosted Hermes Agent infrastructure
 - **Just earned:** Kaggle Python Coder (Dec 1, 2026) and Kaggle Intro to Programming (Dec 4, 2026)
 
----
+<div align="center">✦ ─ ─ ─ ─ ─ ─ ─ ✦</div>
 
-### × `01 — IDENTITY` // 身元
+### ▶ `01 — CHARACTER` // 身元
 
 IT Support Specialist and Cybersecurity Professional based in Pass Christian, MS. A.A.S. Cybersecurity Technology from Mississippi Gulf Coast Community College (May 2026) — a triple credential in a single term (A.A.S. + Diploma + Career Certificate) — earned while leading 5–12 person field crews as Operations Lead at Gulf Coast Landscape Management.
 
 I also run **Eidolon's Reverie**, my independent studio for my own releases — games and software. I work docs-first: evidence → repeatability → reliability. Seeking SOC Analyst (Tier 1), NOC Analyst, IT Support Specialist, or Jr. Security Operations — remote or Gulf Coast on-site. Full archive, labs, and study notes live in the [Dossier](https://github.com/Tometri/Dossier).
 
----
+<div align="center">✦ ─ ─ ─ ─ ─ ─ ─ ✦</div>
 
-### ✦ `02 — RELEASES` // 作品
+### ▶ `02 — RELEASES` // 作品
 
 **Eidolon's Reverie** is my independent studio for my own releases — games and software alike. The LLC is in progress, not yet registered. First release below; more to come. Follow along on [Instagram](https://www.instagram.com/eidolonsreverie) (brand new — release news lives there first).
+
+```
+┌─ MELODY KING ──────────────────────────────────┐
+│  GENRE:  NARRATIVE TURN-BASED RPG              │
+│  ENGINE: GODOT 4.7 · EIDOLON'S REVERIE         │
+│  PLAY:   5–7 HRS STORY · 25–35 HRS 100%        │
+└────────────────────────────────────────────────┘
+```
 
 **Melody King** — *a narrative turn-based RPG about music, nightmares, and the people who drag you back from both.*
 
@@ -61,9 +72,11 @@ Built in Godot 4.7 on **Eidolon's Reverie**, a reusable data-driven in-house eng
 
 **[Play the demo — itch.io](https://tometri.itch.io/melodyking)** · **[Watch — YouTube](https://youtu.be/p-urOLMPGJ4)** · **[Eidolon's Reverie on Instagram](https://www.instagram.com/eidolonsreverie)**
 
----
+<div align="center">✦ ─ ─ ─ ─ ─ ─ ─ ✦</div>
 
-### □ `03 — CERTIFICATIONS` // 認証
+### ▶ `03 — QUEST LOG` // 認証
+
+**QUEST LOG — 16/17 COMPLETE** · ▸ Active quest: CompTIA Linux+ (XK0-006) — exam target Mar 12–14, 2027
 
 | Credential | Issuer | Earned | Valid Thru |
 |------------|--------|--------|------------|
@@ -91,21 +104,21 @@ Built in Godot 4.7 on **Eidolon's Reverie**, a reusable data-driven in-house eng
 
 </div>
 
----
+<div align="center">✦ ─ ─ ─ ─ ─ ─ ─ ✦</div>
 
-### △ `04 — ARSENAL` // 装備
+### ▶ `04 — EQUIPMENT` // 装備
 
 <div align="center">
 
-**`— OPERATING SYSTEMS —`**
+**`▸ OPERATING SYSTEMS`**
 <br/>
 <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,debian,kali,apple" />
 
-**`— SCRIPTING & TOOLS —`**
+**`▸ SCRIPTING & TOOLS`**
 <br/>
 <img src="https://skillicons.dev/icons?i=powershell,bash,python,git" /> <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white&labelColor=2E7D32" /> <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white&labelColor=2E7D32" /> <img src="https://img.shields.io/badge/Nmap-2E7D32?style=flat-square&logo=nmap&logoColor=white&labelColor=1B5E20" />
 
-**`— CLOUD & VIRTUALIZATION —`**
+**`▸ CLOUD & VIRTUALIZATION`**
 <br/>
 <img src="https://skillicons.dev/icons?i=azure,aws" /> <img src="https://img.shields.io/badge/KVM%2Flibvirt-2E7D32?style=flat-square&logo=linux&logoColor=FFFFFF&labelColor=1B5E20" /> <img src="https://img.shields.io/badge/Tailscale-00BFFF?style=flat-square&logo=tailscale&logoColor=white&labelColor=2E7D32" />
 
@@ -115,9 +128,9 @@ Built in Godot 4.7 on **Eidolon's Reverie**, a reusable data-driven in-house eng
 
 </div>
 
----
+<div align="center">✦ ─ ─ ─ ─ ─ ─ ─ ✦</div>
 
-### ○ `05 — FEATURED PROJECTS` // 研究
+### ▶ `05 — INVENTORY` // 研究
 
 **it_support_bot** — Python IT support chatbot: scored retrieval over a curated knowledge base with cited sources, and a deterministic fallback when no LLM key is present. `http.server` UI + CLI, escalation paths, scoped to password resets, VPN, and error codes.
 
@@ -131,9 +144,9 @@ Built in Godot 4.7 on **Eidolon's Reverie**, a reusable data-driven in-house eng
 
 </div>
 
----
+<div align="center">✦ ─ ─ ─ ─ ─ ─ ─ ✦</div>
 
-### × `06 — EXPERIENCE` // 実務
+### ▶ `06 — ADVENTURE LOG` // 実務
 
 **IT Support Specialist Intern — CSCA Consulting | 2023 – Present**
 - Windows hardware/software support — diagnose, resolve, document with minimal downtime
@@ -145,9 +158,9 @@ Built in Godot 4.7 on **Eidolon's Reverie**, a reusable data-driven in-house eng
 - Owned timesheets, payroll, and operational reporting — auditable, on time
 - Built the financial system: receipt reconciliation + categorized expense tracking; field ↔ management liaison
 
----
+<div align="center">✦ ─ ─ ─ ─ ─ ─ ─ ✦</div>
 
-### □ `07 — EDUCATION` // 学歴
+### ▶ `07 — TRAINING` // 学歴
 
 <div align="center">
 
@@ -181,9 +194,9 @@ Built in Godot 4.7 on **Eidolon's Reverie**, a reusable data-driven in-house eng
 
 </details>
 
----
+<div align="center">✦ ─ ─ ─ ─ ─ ─ ─ ✦</div>
 
-### △ `08 — ACTIVITY` // 稼働状況
+### ▶ `08 — STATS` // 稼働状況
 
 <div align="center">
 
@@ -195,13 +208,14 @@ Built in Godot 4.7 on **Eidolon's Reverie**, a reusable data-driven in-house eng
 
 </div>
 
----
+<div align="center">✦ ─ ─ ─ ─ ─ ─ ─ ✦</div>
 
-### ○ `09 — CONTACT` // 通信
+### ▶ `09 — SAVE FILE` // 通信
 
 <div align="center">
 
 ```yaml
+# — SAVE FILE 01 — TRISTEN McDUFF —
 seeking: ["SOC Analyst (Tier 1)", "NOC Analyst", "IT Support Specialist", "Jr. Security Operations"]
 location: "Pass Christian, MS — Remote or Gulf Coast on-site"
 work_style: "Docs-first • Calm under pressure • Five years leading crews in the field"
@@ -217,20 +231,17 @@ inbox: "tristenjweaver@gmail.com"
 
 </div>
 
----
+<div align="center">✦ ─ ─ ─ ─ ─ ─ ─ ✦</div>
 
 - **Studio note:** Eidolon's Reverie is an independent studio for my own releases; the LLC is in progress, not yet registered.
 
-<div align="left">
-
-```ansi
-┌─────────────────────────────────────────────────────────────────────────┐
-│  EIDOLON'S REVERIE  •  INDEPENDENT STUDIO  •  LLC IN PROGRESS           │
-│  “Every release starts as a reverie.”                                    │
-└─────────────────────────────────────────────────────────────────────────┘
-reverie@mondstadt:~/meadow$ █
+```
+┌─────────────────────────────────────────────┐
+│  “Every release starts as a reverie.”       │
+│   — EIDOLON'S REVERIE · INDEPENDENT STUDIO  │
+└─────────────────────────────────────────────┘
 ```
 
-</div>
+> ✓ GAME SAVED — SLOT 01
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6BBF59,50:87CEEB,100:4A90D9&height=90&section=footer&text=END%20OF%20LINE%20%E2%80%94%20%E6%9C%80%E7%B5%82%E8%A1%8C&fontSize=11&fontColor=FFFFFF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6BBF59,50:87CEEB,100:4A90D9&height=90&section=footer&text=TO%20BE%20CONTINUED...&fontSize=16&fontColor=FFFFFF&fontFamily=Press%20Start%202P&desc=EIDOLON%27S%20REVERIE%20%E2%80%94%20EVERY%20RELEASE%20STARTS%20AS%20A%20REVERIE&descSize=11&animation=fadeIn" width="100%" />

@@ -169,7 +169,7 @@ Things I've built, and the lab they run on.
 
 **it_support_bot** — Python IT support chatbot: scored retrieval over a curated knowledge base with cited sources, and a deterministic fallback when no LLM key is present. `http.server` UI + CLI, escalation paths, scoped to password resets, VPN, and error codes.
 
-[![it_support_bot](https://github-readme-stats.vercel.app/api/pin/?username=Tometri&repo=it_support_bot&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&icon_color=4A90D9&text_color=334155)](https://github.com/Tometri/it_support_bot)
+[![it_support_bot](assets/pin-it-support-bot.svg)](https://github.com/Tometri/it_support_bot)
 
 </div>
 
@@ -177,7 +177,7 @@ Things I've built, and the lab they run on.
 
 **Dossier** — Full archive, labs, and study notes: every cert, lab, and project documented as portfolio evidence.
 
-[![Dossier](https://github-readme-stats.vercel.app/api/pin/?username=Tometri&repo=Dossier&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&icon_color=4A90D9&text_color=334155)](https://github.com/Tometri/Dossier)
+[![Dossier](assets/pin-dossier.svg)](https://github.com/Tometri/Dossier)
 
 </div>
 
@@ -185,7 +185,7 @@ Things I've built, and the lab they run on.
 
 **omarchy-999-sunset-theme** — Omarchy theme in a dark Juice WRLD / City Morgue core.
 
-[![omarchy-999-sunset-theme](https://github-readme-stats.vercel.app/api/pin/?username=Tometri&repo=omarchy-999-sunset-theme&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&icon_color=4A90D9&text_color=334155)](https://github.com/Tometri/omarchy-999-sunset-theme)
+[![omarchy-999-sunset-theme](assets/pin-omarchy-999-sunset-theme.svg)](https://github.com/Tometri/omarchy-999-sunset-theme)
 
 </div>
 
@@ -193,7 +193,7 @@ Things I've built, and the lab they run on.
 
 **omarchy-sunset-drive-theme** — Omarchy theme in city-pop / synthwave.
 
-[![omarchy-sunset-drive-theme](https://github-readme-stats.vercel.app/api/pin/?username=Tometri&repo=omarchy-sunset-drive-theme&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&icon_color=4A90D9&text_color=334155)](https://github.com/Tometri/omarchy-sunset-drive-theme)
+[![omarchy-sunset-drive-theme](assets/pin-omarchy-sunset-drive-theme.svg)](https://github.com/Tometri/omarchy-sunset-drive-theme)
 
 </div>
 
@@ -258,9 +258,9 @@ Public activity, live from GitHub.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Tometri&show_icons=true&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&icon_color=4A90D9&text_color=334155&border_radius=8" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tometri&theme=default&bg_color=F7FBFF&title_color=2E7D32&text_color=334155&icon_color=4A90D9&border_color=F7FBFF" height="200" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tometri&theme=default&bg_color=F7FBFF&title_color=2E7D32&text_color=334155&icon_color=4A90D9&border_color=F7FBFF" height="200" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tometri&layout=compact&hide_border=true&bg_color=F7FBFF&title_color=2E7D32&text_color=334155&hide=html" height="155" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tometri&hide_border=true&background=F7FBFF&ring=2E7D32&fire=F2C94C&currStreakLabel=4A90D9&currStreakNum=334155&sideNums=334155&sideLabels=334155&dates=64748B" height="155" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Tometri&hide_border=true&background=F7FBFF&ring=2E7D32&fire=F2C94C&currStreakLabel=4A90D9&currStreakNum=334155&sideNums=334155&sideLabels=334155&dates=64748B" height="155" />
 
 <img src="https://komarev.com/ghpvc/?username=Tometri&label=PROFILE+VIEWS&color=2E7D32&style=flat-square" />
 
